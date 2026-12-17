@@ -2,6 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20999896.svg)](https://doi.org/10.5281/zenodo.20999896)
 
+> **Retired.** This repository is no longer developed, and is archived read-only.
+> Its tools, under the same names and with the fixes made since v3.3.1, are in
+> [bibliograph-mcp](https://github.com/ckgerteis/bibliograph-mcp), one server for the
+> whole family. To load this source alone there, pass `--only cinii` (or set
+> `BIBLIOGRAPH_ONLY=cinii`). Releases up to v3.3.1 stay published and citable at
+> their Zenodo DOIs; cite the release you actually used.
+
 A FastMCP stdio server exposing the [CiNii Research API](https://support.nii.ac.jp/en/cinii/api/api_outline) — Japan's national academic database, operated by the National Institute of Informatics (NII) — as eleven tools for use with Claude Desktop and other MCP clients.
 
 CiNii Research aggregates metadata from KAKEN, CiNii Articles, CiNii Books, IRDB, Crossref, DataCite, PubMed, and NDL Search. There is no established open MCP tooling for it, so this server fills that gap for researchers querying Japanese-language scholarship.
